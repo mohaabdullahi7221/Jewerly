@@ -1,0 +1,170 @@
+.nav{
+    display: flex;
+    justify-content: space-between;
+}
+.nav ul{
+    display: flex;
+    gap: 25px;
+    margin-right: 200px;
+    list-style: none;
+}
+.sawir{
+    display: flex;
+}
+.sawir img{
+    width: 100%;
+    height: 900px;
+}
+.nav h1{
+    color: rgb(4, 4, 133);
+}
+.saw{
+    display: flex;
+    gap: 20px;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.saw img{
+    width: 200px;
+    height: 200px;
+}
+.yes h1{
+    margin-left: 50px;
+    color: rgb(4, 4, 133);
+
+}
+.saw p{
+     color: rgb(4, 4, 133);
+}
+.sanduuq{
+    display: flex;
+}
+.box{
+    background-color: rgb(8, 8, 87);
+    width: 800px;
+    height: 600px;
+
+
+}
+    
+.box h1{
+    color: white;
+    padding: 70px;
+    font-size: 40px;
+    text-align: center;
+}
+.box p{
+    color: white;
+    font-size: 20px;
+    text-align: center;
+}
+.box button{
+    width: 150px;
+    height: 40px;
+    border: none;
+    border-radius: 15px;
+    background-color: white;
+    margin: 100px;
+}
+.dahab img{
+    width: 800px;
+    height: 600px;
+}
+.muq{
+    display: flex;
+    justify-content: space-evenly;
+}
+.LATEST img{
+width: 400px;
+height:400px;
+}
+.Our h1{
+margin-left: 80px;
+color: rgb(8, 8, 87);
+} 
+.san1{
+    margin-top: 40px;
+    width: 400px;
+    margin-left: 100px;
+    height: 150px;
+    border: solid 1px gray;
+    background-color:transparent;
+}
+
+ .san1 p{
+    padding: 40px;
+ }
+ .border{
+    display: flex;
+ }
+ .ok h1{
+    margin-left: 80px;
+    color: rgb(8, 8, 87);
+
+ }  
+ .footer{
+    margin-top: 100px;
+    width: 100%;
+    height: 300px;
+    background-color: rgb(3, 3, 75);
+    color: white;
+    /* padding-left: 100px; */
+    padding-top: 60px;
+    display: flex;
+}
+.gabagabo ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    padding-top: 20px;
+}
+.copy p{
+    padding-top: 30px;
+}
+.app{
+    width: 150px;
+    height: 30px;
+    background-color: white;
+}
+.app{
+    color: black;
+    display: flex;
+    align-items: center;
+    border-radius: 8px;
+    margin-left: 400px;
+    margin-top: 30px;
+}
+.app i{
+    font-size: 25px;
+}
+
+
+
+
+
+
+.app2{
+    width: 150px;
+    height: 30px;
+    background-color: white;
+
+}
+.app2{
+    color: black;
+    display: flex;
+    align-items: center;
+    border-radius: 8px;
+}
+.app2 i{
+    font-size: 25px;
+}
+.app2{
+    margin-left: 400px;
+    margin-top: 30px;
+}
+.gabi h4{
+  padding-left: 400px;
+}
+
+  
